@@ -53,7 +53,7 @@
    "rule": "Si pasan los 3 → despliegue real PEQUEÑO (10-20% capital, 1×, sin apalancar) y re-evaluación 3 meses después. Si falla cualquiera → investigar antes de un solo dólar real."
   }
  },
- "last_update": "2026-12-10",
+ "last_update": "2026-12-11",
  "portfolios": {
   "port_allweather": {
    "name": "Cartera all-weather (4 patas)",
@@ -189,7 +189,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "navs": [
     99.94,
@@ -323,17 +324,18 @@
     97.54,
     97.6,
     97.73,
-    97.43
+    97.43,
+    97.42
    ],
-   "days": 132,
-   "expo": 0.3812,
+   "days": 133,
+   "expo": 0.2854,
    "positions": {
-    "SP500": 0.4778,
-    "NAS100": 0.3047,
-    "DAX": 0.5573,
-    "FTSE100": 0.7594,
+    "SP500": 0.4113,
+    "NAS100": 0.2776,
+    "DAX": 0.5036,
+    "FTSE100": 0.7074,
     "EURJPY": 0.0,
-    "GBPJPY": 1.0,
+    "GBPJPY": 0.0,
     "AUDJPY": 0.0,
     "WTI": 0.0,
     "BRENT": 0.0,
@@ -343,38 +345,13 @@
    },
    "zones": [
     {
-     "symbol": "GBPJPY",
-     "weight": 1.0,
-     "entry_date": "2026-12-09",
-     "entry_price": 210.2,
-     "current_price": 208.54,
-     "pnl_pct": -0.00793,
-     "days": 2,
-     "candles": [
-      {
-       "time": "2026-12-09",
-       "open": 209.21,
-       "high": 210.59,
-       "low": 209.2,
-       "close": 210.2
-      },
-      {
-       "time": "2026-12-10",
-       "open": 210.2,
-       "high": 210.22,
-       "low": 208.32,
-       "close": 208.54
-      }
-     ]
-    },
-    {
      "symbol": "USDJPY",
      "weight": 1.0,
      "entry_date": "2026-11-25",
      "entry_price": 159.2,
-     "current_price": 161.57,
-     "pnl_pct": 0.014874,
-     "days": 16,
+     "current_price": 161.36,
+     "pnl_pct": 0.013543,
+     "days": 17,
      "candles": [
       {
        "time": "2026-11-25",
@@ -473,6 +450,13 @@
        "high": 161.74,
        "low": 160.74,
        "close": 161.57
+      },
+      {
+       "time": "2026-12-11",
+       "open": 161.57,
+       "high": 161.71,
+       "low": 160.96,
+       "close": 161.36
       }
      ]
     },
@@ -481,17 +465,10 @@
      "weight": 1.0,
      "entry_date": "2026-07-10",
      "entry_price": 0.81,
-     "current_price": 0.87,
-     "pnl_pct": 0.070193,
-     "days": 154,
+     "current_price": 0.86,
+     "pnl_pct": 0.066915,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 0.82,
-       "high": 0.82,
-       "low": 0.82,
-       "close": 0.82
-      },
       {
        "time": "2026-07-26",
        "open": 0.82,
@@ -1324,25 +1301,25 @@
        "high": 0.87,
        "low": 0.85,
        "close": 0.87
+      },
+      {
+       "time": "2026-12-11",
+       "open": 0.87,
+       "high": 0.87,
+       "low": 0.86,
+       "close": 0.86
       }
      ]
     },
     {
      "symbol": "FTSE100",
-     "weight": 0.7594,
+     "weight": 0.7074,
      "entry_date": "2026-07-10",
      "entry_price": 10527.91,
-     "current_price": 10805.08,
-     "pnl_pct": 0.026327,
-     "days": 154,
+     "current_price": 10752.2,
+     "pnl_pct": 0.021305,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 10612.29,
-       "high": 10748.87,
-       "low": 10576.89,
-       "close": 10722.8
-      },
       {
        "time": "2026-07-26",
        "open": 10780.3,
@@ -2175,25 +2152,25 @@
        "high": 11008.81,
        "low": 10800.4,
        "close": 10805.08
+      },
+      {
+       "time": "2026-12-11",
+       "open": 10805.58,
+       "high": 10815.58,
+       "low": 10663.51,
+       "close": 10752.2
       }
      ]
     },
     {
      "symbol": "DAX",
-     "weight": 0.5573,
+     "weight": 0.5036,
      "entry_date": "2026-07-10",
      "entry_price": 25107.16,
-     "current_price": 25331.56,
-     "pnl_pct": 0.008937,
-     "days": 154,
+     "current_price": 25256.69,
+     "pnl_pct": 0.005956,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 24778.8,
-       "high": 25134.69,
-       "low": 24695.18,
-       "close": 25075.0
-      },
       {
        "time": "2026-07-26",
        "open": 25289.98,
@@ -3026,25 +3003,25 @@
        "high": 26043.88,
        "low": 25324.46,
        "close": 25331.56
+      },
+      {
+       "time": "2026-12-11",
+       "open": 25332.26,
+       "high": 25360.19,
+       "low": 24887.5,
+       "close": 25256.69
       }
      ]
     },
     {
      "symbol": "SP500",
-     "weight": 0.4778,
+     "weight": 0.4113,
      "entry_date": "2026-07-10",
      "entry_price": 7575.8,
-     "current_price": 7029.74,
-     "pnl_pct": -0.072079,
-     "days": 154,
+     "current_price": 7079.65,
+     "pnl_pct": -0.065491,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 7412.79,
-       "high": 7460.69,
-       "low": 7396.28,
-       "close": 7408.64
-      },
       {
        "time": "2026-07-26",
        "open": 7454.3,
@@ -3877,25 +3854,25 @@
        "high": 7290.8,
        "low": 7026.13,
        "close": 7029.74
+      },
+      {
+       "time": "2026-12-11",
+       "open": 7030.13,
+       "high": 7124.65,
+       "low": 6986.35,
+       "close": 7079.65
       }
      ]
     },
     {
      "symbol": "NAS100",
-     "weight": 0.3047,
+     "weight": 0.2776,
      "entry_date": "2026-07-10",
      "entry_price": 29832.69,
-     "current_price": 25820.12,
-     "pnl_pct": -0.134502,
-     "days": 154,
+     "current_price": 26340.64,
+     "pnl_pct": -0.117054,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 28524.26,
-       "high": 28569.22,
-       "low": 28056.64,
-       "close": 28135.84
-      },
       {
        "time": "2026-07-26",
        "open": 28435.99,
@@ -4728,6 +4705,13 @@
        "high": 27002.38,
        "low": 25800.96,
        "close": 25820.12
+      },
+      {
+       "time": "2026-12-11",
+       "open": 25821.46,
+       "high": 26499.36,
+       "low": 25618.72,
+       "close": 26340.64
       }
      ]
     }
@@ -4867,7 +4851,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "navs": [
     99.94,
@@ -5001,63 +4986,32 @@
     97.22,
     97.24,
     97.41,
-    96.84
+    96.84,
+    96.87
    ],
-   "days": 132,
-   "expo": 0.286,
+   "days": 133,
+   "expo": 0.1583,
    "positions": {
-    "SP500": 0.4778,
-    "NAS100": 0.3047,
-    "DAX": 0.5573,
-    "FTSE100": 0.7594,
+    "SP500": 0.4113,
+    "NAS100": 0.2776,
+    "DAX": 0.5036,
+    "FTSE100": 0.7074,
     "EURJPY": 0.0,
-    "GBPJPY": 1.0,
+    "GBPJPY": 0.0,
     "AUDJPY": 0.0,
     "WTI": 0.0,
     "BRENT": 0.0
    },
    "zones": [
     {
-     "symbol": "GBPJPY",
-     "weight": 1.0,
-     "entry_date": "2026-12-09",
-     "entry_price": 210.2,
-     "current_price": 208.54,
-     "pnl_pct": -0.00793,
-     "days": 2,
-     "candles": [
-      {
-       "time": "2026-12-09",
-       "open": 209.21,
-       "high": 210.59,
-       "low": 209.2,
-       "close": 210.2
-      },
-      {
-       "time": "2026-12-10",
-       "open": 210.2,
-       "high": 210.22,
-       "low": 208.32,
-       "close": 208.54
-      }
-     ]
-    },
-    {
      "symbol": "FTSE100",
-     "weight": 0.7594,
+     "weight": 0.7074,
      "entry_date": "2026-07-10",
      "entry_price": 10527.91,
-     "current_price": 10805.08,
-     "pnl_pct": 0.026327,
-     "days": 154,
+     "current_price": 10752.2,
+     "pnl_pct": 0.021305,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 10612.29,
-       "high": 10748.87,
-       "low": 10576.89,
-       "close": 10722.8
-      },
       {
        "time": "2026-07-26",
        "open": 10780.3,
@@ -5890,25 +5844,25 @@
        "high": 11008.81,
        "low": 10800.4,
        "close": 10805.08
+      },
+      {
+       "time": "2026-12-11",
+       "open": 10805.58,
+       "high": 10815.58,
+       "low": 10663.51,
+       "close": 10752.2
       }
      ]
     },
     {
      "symbol": "DAX",
-     "weight": 0.5573,
+     "weight": 0.5036,
      "entry_date": "2026-07-10",
      "entry_price": 25107.16,
-     "current_price": 25331.56,
-     "pnl_pct": 0.008937,
-     "days": 154,
+     "current_price": 25256.69,
+     "pnl_pct": 0.005956,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 24778.8,
-       "high": 25134.69,
-       "low": 24695.18,
-       "close": 25075.0
-      },
       {
        "time": "2026-07-26",
        "open": 25289.98,
@@ -6741,25 +6695,25 @@
        "high": 26043.88,
        "low": 25324.46,
        "close": 25331.56
+      },
+      {
+       "time": "2026-12-11",
+       "open": 25332.26,
+       "high": 25360.19,
+       "low": 24887.5,
+       "close": 25256.69
       }
      ]
     },
     {
      "symbol": "SP500",
-     "weight": 0.4778,
+     "weight": 0.4113,
      "entry_date": "2026-07-10",
      "entry_price": 7575.8,
-     "current_price": 7029.74,
-     "pnl_pct": -0.072079,
-     "days": 154,
+     "current_price": 7079.65,
+     "pnl_pct": -0.065491,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 7412.79,
-       "high": 7460.69,
-       "low": 7396.28,
-       "close": 7408.64
-      },
       {
        "time": "2026-07-26",
        "open": 7454.3,
@@ -7592,25 +7546,25 @@
        "high": 7290.8,
        "low": 7026.13,
        "close": 7029.74
+      },
+      {
+       "time": "2026-12-11",
+       "open": 7030.13,
+       "high": 7124.65,
+       "low": 6986.35,
+       "close": 7079.65
       }
      ]
     },
     {
      "symbol": "NAS100",
-     "weight": 0.3047,
+     "weight": 0.2776,
      "entry_date": "2026-07-10",
      "entry_price": 29832.69,
-     "current_price": 25820.12,
-     "pnl_pct": -0.134502,
-     "days": 154,
+     "current_price": 26340.64,
+     "pnl_pct": -0.117054,
+     "days": 155,
      "candles": [
-      {
-       "time": "2026-07-24",
-       "open": 28524.26,
-       "high": 28569.22,
-       "low": 28056.64,
-       "close": 28135.84
-      },
       {
        "time": "2026-07-26",
        "open": 28435.99,
@@ -8443,6 +8397,13 @@
        "high": 27002.38,
        "low": 25800.96,
        "close": 25820.12
+      },
+      {
+       "time": "2026-12-11",
+       "open": 25821.46,
+       "high": 26499.36,
+       "low": 25618.72,
+       "close": 26340.64
       }
      ]
     }
