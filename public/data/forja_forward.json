@@ -351,7 +351,7 @@
      "entry_price": 159.2,
      "current_price": 161.36,
      "pnl_pct": 0.013543,
-     "days": 17,
+     "days": 18,
      "candles": [
       {
        "time": "2026-11-25",
@@ -467,7 +467,7 @@
      "entry_price": 0.81,
      "current_price": 0.86,
      "pnl_pct": 0.066915,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -1318,7 +1318,7 @@
      "entry_price": 10527.91,
      "current_price": 10752.2,
      "pnl_pct": 0.021305,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -2169,7 +2169,7 @@
      "entry_price": 25107.16,
      "current_price": 25256.69,
      "pnl_pct": 0.005956,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -3020,7 +3020,7 @@
      "entry_price": 7575.8,
      "current_price": 7079.65,
      "pnl_pct": -0.065491,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -3871,7 +3871,7 @@
      "entry_price": 29832.69,
      "current_price": 26340.64,
      "pnl_pct": -0.117054,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -5010,7 +5010,7 @@
      "entry_price": 10527.91,
      "current_price": 10752.2,
      "pnl_pct": 0.021305,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -5861,7 +5861,7 @@
      "entry_price": 25107.16,
      "current_price": 25256.69,
      "pnl_pct": 0.005956,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -6712,7 +6712,7 @@
      "entry_price": 7575.8,
      "current_price": 7079.65,
      "pnl_pct": -0.065491,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
@@ -7563,7 +7563,7 @@
      "entry_price": 29832.69,
      "current_price": 26340.64,
      "pnl_pct": -0.117054,
-     "days": 155,
+     "days": 156,
      "candles": [
       {
        "time": "2026-07-26",
