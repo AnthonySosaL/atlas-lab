@@ -371,9 +371,9 @@
      "weight": 1.0,
      "entry_date": "2026-11-25",
      "entry_price": 159.2,
-     "current_price": 161.94,
-     "pnl_pct": 0.017217,
-     "days": 30,
+     "current_price": 161.75,
+     "pnl_pct": 0.01598,
+     "days": 31,
      "candles": [
       {
        "time": "2026-11-25",
@@ -556,6 +556,13 @@
        "high": 162.03,
        "low": 161.71,
        "close": 161.94
+      },
+      {
+       "time": "2026-12-25",
+       "open": 161.95,
+       "high": 162.0,
+       "low": 161.73,
+       "close": 161.75
       }
      ]
     },
@@ -565,16 +572,9 @@
      "entry_date": "2026-07-10",
      "entry_price": 0.81,
      "current_price": 0.86,
-     "pnl_pct": 0.065393,
-     "days": 168,
+     "pnl_pct": 0.065381,
+     "days": 169,
      "candles": [
-      {
-       "time": "2026-08-07",
-       "open": 0.81,
-       "high": 0.81,
-       "low": 0.81,
-       "close": 0.81
-      },
       {
        "time": "2026-08-09",
        "open": 0.81,
@@ -1407,6 +1407,13 @@
        "high": 0.87,
        "low": 0.86,
        "close": 0.86
+      },
+      {
+       "time": "2026-12-25",
+       "open": 0.86,
+       "high": 0.86,
+       "low": 0.86,
+       "close": 0.86
       }
      ]
     },
@@ -1417,7 +1424,7 @@
      "entry_price": 10527.91,
      "current_price": 10969.9,
      "pnl_pct": 0.041983,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -2268,7 +2275,7 @@
      "entry_price": 25107.16,
      "current_price": 26460.69,
      "pnl_pct": 0.05391,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -3119,7 +3126,7 @@
      "entry_price": 7575.8,
      "current_price": 7425.61,
      "pnl_pct": -0.019825,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -3970,7 +3977,7 @@
      "entry_price": 29832.69,
      "current_price": 27971.82,
      "pnl_pct": -0.062377,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -5131,7 +5138,7 @@
      "entry_price": 10527.91,
      "current_price": 10969.9,
      "pnl_pct": 0.041983,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -5982,7 +5989,7 @@
      "entry_price": 25107.16,
      "current_price": 26460.69,
      "pnl_pct": 0.05391,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -6833,7 +6840,7 @@
      "entry_price": 7575.8,
      "current_price": 7425.61,
      "pnl_pct": -0.019825,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
@@ -7684,7 +7691,7 @@
      "entry_price": 29832.69,
      "current_price": 27971.82,
      "pnl_pct": -0.062377,
-     "days": 168,
+     "days": 169,
      "candles": [
       {
        "time": "2026-08-07",
